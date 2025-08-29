@@ -1,0 +1,32 @@
+{
+  "groups": [
+    {
+      "name": "app",
+      "type": "com.example.bfh.AppProps",
+      "sourceType": "com.example.bfh.AppProps"
+    }
+  ],
+  "properties": [
+    {
+      "name": "app.bearer-prefix",
+      "type": "java.lang.String",
+      "sourceType": "com.example.bfh.AppProps"
+    },
+    {
+      "name": "app.email",
+      "type": "java.lang.String",
+      "sourceType": "com.example.bfh.AppProps"
+    },
+    {
+      "name": "app.name",
+      "type": "java.lang.String",
+      "sourceType": "com.example.bfh.AppProps"
+    },
+    {
+      "name": "app.reg-no",
+      "type": "java.lang.String",
+      "sourceType": "com.example.bfh.AppProps"
+    }
+  ],
+  "hints": []
+}

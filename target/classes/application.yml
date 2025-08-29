@@ -1,0 +1,10 @@
+app:
+  name: "K. Sai Adithya"        # TODO: change
+  regNo: "22BCE7268"       # TODO: change
+  email: "saiadithya2095@gmail.com"  # TODO: change
+  # If the platform expects "Authorization: <accessToken>" leave bearerPrefix empty.
+  # If they actually expect "Authorization: Bearer <accessToken>", set to "Bearer ".
+  bearerPrefix: ""         # or "Bearer "
+logging:
+  level:
+    root: INFO
