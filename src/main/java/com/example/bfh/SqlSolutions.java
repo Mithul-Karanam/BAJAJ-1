@@ -5,18 +5,24 @@ public final class SqlSolutions {
 
     
     public static final String QUESTION1_SQL = """
--- TODO: paste the final SQL for Question 1 here.
--- Example:
--- SELECT col1, COUNT(*) FROM table_name GROUP BY col1 ORDER BY COUNT(*) DESC;
+
 """;
 
     
     public static final String QUESTION2_SQL = """
-    SELECT MAX(salary) AS second_highest_salary
-    FROM employees
-    WHERE salary < (SELECT MAX(salary) FROM employees);
-
-
-
+    SELECT 
+    e1.EMP_ID,
+    e1.FIRST_NAME,
+    e1.LAST_NAME,
+    d.DEPARTMENT_NAME,
+    COUNT(e2.EMP_ID) AS YOUNGER_EMPLOYEES_COUNT
+FROM EMPLOYEE e1
+JOIN DEPARTMENT d 
+    ON e1.DEPARTMENT = d.DEPARTMENT_ID
+LEFT JOIN EMPLOYEE e2 
+    ON e1.DEPARTMENT = e2.DEPARTMENT
+   AND e2.DOB > e1.DOB   -- younger means DOB later
+GROUP BY e1.EMP_ID, e1.FIRST_NAME, e1.LAST_NAME, d.DEPARTMENT_NAME
+ORDER BY e1.EMP_ID DESC;
 """;
 }
